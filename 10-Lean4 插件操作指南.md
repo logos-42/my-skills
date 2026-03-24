@@ -90,8 +90,15 @@ lean_lib MyProject where
 ```
 
 ### lean-toolchain 配置
+
+**稳定版（推荐）:**
 ```
 leanprover/lean4:v4.28.0
+```
+
+**最新版（nightly）:**
+```
+leanprover/lean4:v4.29.0
 ```
 
 ## 第三部分：常见错误修复
@@ -104,7 +111,7 @@ leanprover/lean4:v4.28.0
 cat lean-toolchain
 
 # 切换到正确版本
-elan override set leanprover/lean4:v4.15.0
+elan override set leanprover/lean4:v4.28.0
 
 # 清理并重建
 lake clean
@@ -140,14 +147,17 @@ Mathlib.Tactic.ring
 **原因**: 版本未安装或网络问题
 **解决**:
 ```bash
-# 安装指定版本
-elan install leanprover/lean4:v4.15.0
+# 安装稳定版 (推荐)
+elan install leanprover/lean4:v4.28.0
+
+# 安装最新版 (nightly)
+elan install leanprover/lean4:v4.29.0
 
 # 设置为全局默认
-elan default leanprover/lean4:v4.15.0
+elan default leanprover/lean4:v4.28.0
 
 # 或者为当前项目设置
-elan override set leanprover/lean4:v4.15.0
+elan override set leanprover/lean4:v4.28.0
 ```
 
 ### 错误 5: "VSCode 插件无响应"
